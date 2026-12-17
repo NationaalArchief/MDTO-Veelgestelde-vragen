@@ -84,7 +84,7 @@ Daarnaast kan MDTO gebruikt worden als naslagwerk voor iedereen die gebruik wil 
 ## Waarom gebruik je MDTO?
 Het doel van MDTO is het op uniforme manier vastleggen en uitwisselen van de metagegevens die noodzakelijk zijn voor de duurzame toegankelijkheid van overheidsinformatie. Zodat er bij het vastleggen geen waardevolle metagegevens vergeten worden, en er bij het uitwisselen geen foutgevoelige en bewerkelijke vertalingen nodig zijn. Hiermee worden de kwaliteit van de metagegevens bevorderd en de kosten voor uitwisselen verlaagd.
 
-De Archiefregeling 2009 verplicht elke overheidsorganisatie een metagegevensschema vast te leggen en aan elk blijvend te bewaren informatieobject bepaalde metagegevens koppelen ([Artikel 19](https://wetten.overheid.nl/jci1.3:c:BWBR0027041&hoofdstuk=3&paragraaf=1&artikel=19&z=2014-01-01&g=2014-01-01), alleen van toepassing op blijvend te bewaren informatie). MDTO helpt om aan deze verplichting te voldoen.
+De Archiefregeling verplicht in [artikel 2.5](https://zoek.officielebekendmakingen.nl/stcrt-2026-40895.html) dat een overheidsorganisatie één of meerdere metagegevensschema's vaststelt en aan documenten metagegevens koppelt conform deze vastgestelde metagegevensschema's. MDTO helpt om aan deze verplichting te voldoen.
 
 Daarnaast kan MDTO kosten sparen bij het ontwikkelen van een informatiesysteem. Door het metagegevensschema,  XML-schema en SIP-specificatie herbruikbare basiselementen te gebruiken in het ontwerp van het informatiesysteem. 
 
