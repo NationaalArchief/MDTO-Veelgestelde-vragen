@@ -1,7 +1,7 @@
 # Verhouding tot wetgeving en andere standaarden
 
 ## Wat is de relatie met archiefwetgeving?
-[Artikel 19 van de Archiefregeling](https://wetten.overheid.nl/jci1.3:c:BWBR0027041&hoofdstuk=3&paragraaf=1&artikel=19&z=2014-01-01&g=2014-01-01) verplicht een overheidsorganisatie voor hun blijvend te bewaren informatie een metagegevensschema vast te stellen zoals bedoeld in NEN-ISO 23081. Het MDTO-metagegevensschema kan daarvoor als basis dienen, aangevuld met de domein- en/of organisatiespecifieke metagegevens die niet in het MDTO-metagegevensschema opgenomen zijn.
+[Artikel 2.5 van de Archiefregeling 2026](https://zoek.officielebekendmakingen.nl/stcrt-2026-40895.html) stelt verplicht dat een overheidsorganisatie één of meerdere metagegevensschema's vaststelt als bedoeld in NEN-ISO 23081. Het MDTO-metagegevensschema kan daarvoor als basis dienen, aangevuld met de domein- en/of organisatiespecifieke metagegevens die niet in het MDTO-metagegevensschema opgenomen zijn.
 
 ## Is er een verband met de Wet open overheid (Woo)?
 De Woo kent een aantal gronden waarop de openbaarheid van informatie beperkt kan worden. Aan de hand van MDTO kunnen gegevens over beperkingen worden vastgelegd en/of uitgewisseld. De Woo kan vanuit het oogpunt van MDTO gezien worden als een (externe) begrippenlijst voor beperkingen aan het gebruik van informatieobjecten.
