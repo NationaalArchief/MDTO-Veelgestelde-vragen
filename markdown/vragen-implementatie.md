@@ -4,7 +4,7 @@
 MDTO komt tegemoet aan een aantal knelpunten die bij het gebruik van TMLO en/of TMR zijn geïdentificeerd. Kort gezegd betekent overgaan op MDTO dat organisaties bij het uitwisselen van informatie minder of geen last van die knelpunten hebben. MDTO wordt idealiter gebruikt op het moment dat er een verandering gaande is: bij het ontwerpen van een nieuw informatiesysteem, bij een nieuwe koppeling tussen informatiesystemen of bij het opstellen van nieuwe kaders. Mocht dat op korte termijn spelen, dan kan dit aanleiding zijn om op dat moment over te gaan op MDTO.
 
 ## Vanaf welk moment moet bij overbrenging aan MDTO voldaan worden?
-Dat bepaalt de betreffende archiefinstelling, al dan niet in overleg met de overbrengende organisatie(s). Neem hiervoor contact op met de archiefinstelling. 
+Dat bepaalt de betreffende archiefdienst, al dan niet in overleg met de overbrengende organisatie(s). Neem hiervoor contact op met de archiefdienst. 
 
 ## Hoe lang mogen we nog gebruik maken van TMLO/TMR?
 Dat is niet vastgelegd in MDTO omdat MDTO uit zichzelf niet verplicht is. Het is aan overheidsorganisaties zelf (of overkoepelende organisaties die hiertoe het mandaat hebben) om te bepalen wat de overgangstermijn van TMLO/TMR naar MDTO is.
