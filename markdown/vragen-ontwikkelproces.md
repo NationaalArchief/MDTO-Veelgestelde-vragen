@@ -2,7 +2,7 @@
 
 ## Is bij het maken van MDTO ook feedback en advies gevraagd aan leveranciers van informatiesystemen of alleen van gebruikers?
 
-Leveranciers hebben ook input geleverd. Bij de ontwikkeling van MDTO heeft het Nationaal Archief gebruik gemaakt van redactiegroepen, waarin experts vanuit overheidsorganisaties, archiefinstellingen en ook leveranciers een inhoudelijke bijdrage hebben geleverd. Bij de openbare review in 2019 hebben we ook weer leveranciers opgeroepen om te reageren. De feedback die dit opleverde is zoveel mogelijk verwerkt in MDTO.
+Leveranciers hebben ook input geleverd. Bij de ontwikkeling van MDTO heeft het Nationaal Archief gebruik gemaakt van redactiegroepen, waarin experts vanuit overheidsorganisaties, archiefdiensten en ook leveranciers een inhoudelijke bijdrage hebben geleverd. Bij de openbare review in 2019 hebben we ook weer leveranciers opgeroepen om te reageren. De feedback die dit opleverde is zoveel mogelijk verwerkt in MDTO.
 
 ## Waarom is MDTO ontwikkeld?
 
@@ -20,7 +20,7 @@ Voor een betere synergie tussen TMLO en TMR en een zo efficiënt mogelijke inzet
 De [module Aanleverproces Submission Information Package](https://nationaalarchief.github.io/MDTO-SIP-aanleverproces/) is gebaseerd op de use case (de in kaart gebrachte systeemeisen) voor het aanleveren van metagegevens en bestanden aan een e-depot (in MDTO ‘doelsysteem’). Dit is niet de enige vastgestelde use case rondom uitwisseling. Op het Kennisplatform Informatie en Archief (KIA) staat een overzicht van de use cases die eerder zijn opgehaald. Deze andere use cases werken we op termijn uit, afhankelijk van de prioriteit die de Standaardisatieraad hieraan geeft.  
 
 <strong>Ontwikkelproces</strong><br>
-Het Nationaal Archief heeft de redactie gevoerd over de inhoud van alle modules van MDTO. Sinds 2019 begeleiden redactiegroepen het Nationaal Archief inhoudelijk bij een aantal modules van MDTO. In de redactiegroepen zitten experts van overheidsorganisaties, archiefinstellingen en (software)leveranciers.  Het Nationaal Archief heeft met hen conceptversies gedeeld ter review en inhoudelijke keuzes besproken. 
+Het Nationaal Archief heeft de redactie gevoerd over de inhoud van alle modules van MDTO. Sinds 2019 begeleiden redactiegroepen het Nationaal Archief inhoudelijk bij een aantal modules van MDTO. In de redactiegroepen zitten experts van overheidsorganisaties, archiefdiensten en (software)leveranciers.  Het Nationaal Archief heeft met hen conceptversies gedeeld ter review en inhoudelijke keuzes besproken. 
 
 Ook zijn gedurende het proces twee openbare reviews gehouden: 
 
@@ -48,7 +48,7 @@ De structuur van de specificatie van klassen en attributen is verbeterd. Hierdoo
 TMLO en TMR bestaan uit één onderdeel: het metagegevensschema.
 Ze voorzien niet in een machineleesbaar schema (XML) en een uitwisselingsprotocol.
 
-In de praktijk hebben archiefinstellingen daar zelf invulling aan gegeven. Dit leidde tot onderlinge verschillen (in wat en hoe er uitgewisseld wordt). MDTO kent meerdere modules, waarvan een deel normerend is en een deel niet. Hiermee is ook de uitwisseling zelf gestandaardiseerd.
+In de praktijk hebben archiefdiensten daar zelf invulling aan gegeven. Dit leidde tot onderlinge verschillen (in wat en hoe er uitgewisseld wordt). MDTO kent meerdere modules, waarvan een deel normerend is en een deel niet. Hiermee is ook de uitwisseling zelf gestandaardiseerd.
 
 Modules van MDTO zijn:
 | Normerend                  | Niet-normerend             |

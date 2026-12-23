@@ -3,10 +3,10 @@
 ## Wat is het verschil tussen informatieobject en bestand?
 Een bestand is de representatie van de inhoud van een informatieobject. Het is in die zin een specifieke technische vorm om een informatieobject in vast te leggen. Een informatieobject kan gerepresenteerd worden door meerdere bestanden. Het onderscheid tussen informatieobject en bestand maakt het mogelijk om voor beide objecten aparte attributen te specificeren. De attributen gerelateerd aan een informatieobject beschrijven daarbij de inhoud en de context van het informatieobject. De attributen gerelateerd aan bestanden zijn vooral gericht op het vastleggen van vormkenmerken zoals het bestandsformaat. Zie verder de inleiding van het metagegevensschema voor een beschrijving van het object Bestand. 
 
-## MDTO gebruikt de term ‘informatieobject’, terwijl in de Wet open overheid en de nieuwe Archiefwet voor de term ’document‘ is gekozen. Is dit niet verwarrend?
+## MDTO gebruikt de term ‘informatieobject’, terwijl in de Wet open overheid en de Archiefwet 2026 voor de term ’document‘ is gekozen. Is dit niet verwarrend?
 MDTO heeft een aantal doelgroepen benoemd, waaronder leveranciers en ontwerpers van informatiesystemen. MDTO gebruikt zoveel mogelijk bestaande termen die aansluiten bij de terminologie die gebruikt wordt binnen de doelgroepen. ‘Informatieobject’ wordt vanuit dat oogpunt als voorkeursterm gebruikt. Het is daarnaast een term die binnen de [NORA](https://www.noraonline.nl/wiki/Nederlandse_Overheid_Referentie_Architectuur_(NORA)) en [DUTO](https://www.nationaalarchief.nl/archiveren/kennisbank/duto-raamwerk) gebruikt wordt, waarbij de term ‘document’ als alternatief wordt gezien. 
 
-De term ‘document’ wordt veelal geassocieerd met tekstdocumenten (bijvoorbeeld gerepresenteerd in de vorm van Word-bestanden). Maar zoals het in de nieuwe Archiefwet wordt bedoeld, omvat het meer dan alleen tekstdocumenten (gedocumenteerde informatie in enigerlei vorm).
+De term ‘document’ wordt veelal geassocieerd met tekstdocumenten (bijvoorbeeld gerepresenteerd in de vorm van Word-bestanden). Maar zoals het in de Archiefwet 2026 wordt bedoeld, omvat het meer dan alleen tekstdocumenten (gedocumenteerde informatie in enigerlei vorm).
 
 ## Waarom bevat MDTO geen domeinspecifieke metagegevens?
 Het doel van MDTO is om als norm te worden toegepast op alle informatiesystemen. Vanuit dat oogpunt specificeert het gegevens die generiek zijn voor de Nederlandse overheid. Dus dat ze voorkomen bij (bijna) alle overheidsorganisaties, werkprocessen en informatiesoorten. 
